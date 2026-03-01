@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support Branch Dashboard</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="container">
+    <h1 class="title">Статистика актива ветки Support</h1>
+
+    <div class="grid-top">
+
+        <div class="card glass">
+            <div class="card-header">
+                <h3>Недельная активность</h3>
+                <div class="legend-simple">
+
+                </div>
+            </div>
+            <div class="chart-container">
+                <canvas id="mainWeekly"></canvas>
+            </div>
+        </div>
+
+        <div class="card glass">
+            <h3>Суточная активность</h3>
+            <div class="chart-container">
+                <canvas id="dailyActivity"></canvas>
+            </div>
+        </div>
+
+        <div class="stats-col">
+            <div class="stat-pill fade-in">
+                <div class="count" id="total-on-branch">0</div>
+                <div class="label">Всего на ветке</div>
+            </div>
+            <div class="stat-pill fade-in">
+                <div class="count" id="new-members">0</div>
+                <div class="label">Новых участников</div>
+            </div>
+            <div class="stat-pill fade-in">
+                <div class="count" id="max-online">0</div>
+                <div class="label">Максимальный актив</div>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="grid-bottom">
+
+        <div class="card glass small-card">
+            <h3>Недельная Darkness</h3>
+            <div class="chart-container-sm">
+                <canvas id="darknessChart"></canvas>
+            </div>
+        </div>
+
+        <div class="card glass small-card">
+            <h3>Недельная Hatori</h3>
+            <div class="chart-container-sm">
+                <canvas id="hatoriChart"></canvas>
+            </div>
+        </div>
+
+        <div class="card glass small-card">
+            <h3>Недельная Elysium</h3>
+            <div class="chart-container-sm">
+                <canvas id="elysiumChart"></canvas>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

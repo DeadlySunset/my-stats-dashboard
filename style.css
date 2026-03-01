@@ -1,0 +1,119 @@
+:root {
+    --red: #cc3333;
+    --glass: rgba(20, 20, 20, 0.7);
+    --border: rgba(255, 255, 255, 0.1);
+}
+
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    color: white;
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.6)),
+    url('img/img1.png') no-repeat center center fixed;
+    background-size: cover;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 95%;
+    max-width: 1250px;
+    padding: 20px;
+}
+
+.title {
+    font-size: 2.2rem;
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+/* Сетки */
+.grid-top {
+    display: grid;
+    grid-template-columns: 1.5fr 1.5fr 1fr;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.grid-bottom {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* Карточки */
+.glass {
+    background: var(--glass);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid var(--border);
+    border-radius: 30px;
+    padding: 20px;
+    transition: transform 0.3s ease;
+}
+
+.glass:hover {
+    transform: translateY(-5px);
+    border-color: var(--red);
+}
+
+h3 {
+    text-align: center;
+    color: #e0e0e0;
+    font-weight: 300;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+/* Контейнеры графиков (фикс высоты) */
+.chart-wrap {
+    position: relative;
+    height: 230px;
+    width: 100%;
+}
+
+.chart-wrap-sm {
+    position: relative;
+    height: 160px;
+    width: 100%;
+}
+
+/* Правая панель */
+.stats-col {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.stat-pill {
+    background: linear-gradient(135deg, rgba(130, 30, 30, 0.5), rgba(60, 10, 10, 0.5));
+    border-radius: 50px;
+    padding: 20px;
+    text-align: center;
+    border: 1px solid var(--border);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+}
+
+.count {
+    font-size: 2.4rem;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.label {
+    font-size: 0.95rem;
+    color: #ccc;
+    margin-top: 5px;
+}
+
+/* Анимация */
+.fade-in {
+    animation: fadeIn 0.8s ease forwards;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
